@@ -22,3 +22,6 @@
 [submodule "mcpelauncher-common"]
 	path = mcpelauncher-common
 	url = ../mcpelauncher-common.git
+[submodule "x-signin-ui-qt"]
+	path = x-signin-ui-qt
+	url = ../x-signin-ui-qt
